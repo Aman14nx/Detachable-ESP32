@@ -1,0 +1,21 @@
+﻿Project Title: 		Esp32_chip_head
+Borard Title: 		Board1
+PCB Title: 		PCB1
+Time: 		2026-08-11 23:15:33
+
+Borard Size: 		3755mil x 1095mil
+Layers: 		Total 22, Copper 2
+
+Devices: 		24
+Footprints: 		17
+Components: 		Total 44,Top Layer 42,Bottom Layer 2
+Pads: 		Total 220, Top Side Table Stick 155,Bottom Side Table Stick 0,Metallized Hole 65, Nonmetallic Hole 0
+Nets: 		Total 46, Unrouted 0
+Test Point: 		Nets Total 46, Has Testpoint Nets 0, Testpoint Coverage 0%
+ 		Total 0, Top Side Testpoints 0, Bottom Side Testpoints 0
+
+Slot Region: 		0
+Vias: 		Total 49, Through Vias 49, Blind Or Buried Vais 0
+CopperAreas: 		7
+Length of Tracks: 		45401.2mil
+
