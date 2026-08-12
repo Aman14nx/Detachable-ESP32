@@ -1,4 +1,3 @@
-<img width="2560" height="1920" alt="PCB" src="https://github.com/user-attachments/assets/ad17b95d-5579-4296-bc63-d0521f41e687" />
 # Detachable-ESP32
 
 A custom-designed ESP32 controller board developed as part of my **Smart Light IoT project**.
