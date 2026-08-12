@@ -1,3 +1,4 @@
+<img width="2560" height="1920" alt="PCB" src="https://github.com/user-attachments/assets/ad17b95d-5579-4296-bc63-d0521f41e687" />
 # Detachable-ESP32
 
 A custom-designed ESP32 controller board developed as part of my **Smart Light IoT project**.
@@ -97,3 +98,10 @@ This repository will be updated as the hardware and firmware continue to develop
 ---
 
 **Built as part of an ESP32-based Smart Light IoT project.**
+
+
+<img width="2560" height="1920" alt="PCB 2" src="https://github.com/user-attachments/assets/9feffde4-7049-43c2-8ab5-28d986416db8" />
+<img width="2560" height="1920" alt="PCB" src="https://github.com/user-attachments/assets/76e5a8e3-9e59-4a57-a566-59ebf34ac174" />
+
+
+
