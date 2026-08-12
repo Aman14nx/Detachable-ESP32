@@ -14,7 +14,8 @@ The goal of this project was to design a compact, modular controller that can be
 ### PCB
 <img width="803" height="333" alt="main" src="https://github.com/user-attachments/assets/23a8a9ff-2dcb-4827-9874-f3c8465d3ba0" />
 
-> Add the bottom-layer PCB image here.
+<img width="4698" height="3326" alt="SCH_Schematic1_1-P1_2026-08-11" src="https://github.com/user-attachments/assets/6759a894-ba64-48c9-92b1-f63f3168ec7a" />
+
 
 ## 🔧 Main Features
 
@@ -67,19 +68,12 @@ The PCB also integrates the supporting circuitry needed around the ESP32, includ
 
 ```text
 ├── README.md
-├── PCB/
-│   ├── schematic/
+│   ├── schematic
 │   ├── pcb/
-│   └── fabrication/
-├── BOM/
+│   └── fabrication
 │   └── BOM.xlsx
-├── Firmware/
-│   └── ...
-├── Images/
-│   ├── pcb-top.png
-│   └── pcb-bottom.png
-└── Documentation/
-    └── ...
+└── Documentation
+    
 ```
 
 ## 🚧 Project Status
